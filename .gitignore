@@ -1,0 +1,22 @@
+# Secrets — never commit keys
+.env
+*.env
+key.txt
+*key*.txt
+issued_keys.csv
+keygen.py
+DEVELOPER_KEYS_README.txt
+.gt_clipper/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# App output / runtime
+output/
+*.mp4
+*.mp3
+*.wav
+.ytdlp_updated

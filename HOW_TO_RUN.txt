@@ -1,0 +1,25 @@
+BRAINCLIP STUDIO v12 - HOW TO RUN (Windows)
+1. Unzip this folder anywhere (Desktop is fine).
+2. Double-click START_BRAINCLIP.bat
+3. First run only: it creates the environment and installs packages (a few minutes, internet needed).
+4. The BrainClip Studio window opens automatically. Keep the black window open while using it.
+5. Close the app window to stop.
+You need Python 3.10+: https://www.python.org/downloads/ (tick "Add python.exe to PATH")
+
+NEW IN v12: English text throughout the app, an animated sliding dark/light
+theme toggle, text-overflow fixes so long names stay inside their boxes, and
+no update notifications.
+Post-clip Editor: click Edit on a Results/Projects/Live clip, drag the
+caption/title/sticker to move it, camera zoom/pan, trim + middle-section cut,
+speed, volume/music, timeline. Export creates clip_N_edited.mp4 (the original
+stays safe).
+Home: hero quick-start (paste a link, pick Podcast/Gaming/Stream/General,
+Create Clips), real stats, workflow steps, template + caption quick-pick
+strips, recent projects, and a Brain score explainer.
+All features are unlocked - 28 caption styles, all layouts, Live Stream, no
+credit limits. Templates, Engagement Brain and Podcast/Gaming/Stream modes
+are included.
+Live Stream dashboard: LIVE hero, YouTube/Twitch/Kick platform auto-detect,
+session stats (clips, average Brain score, uptime), auto-clip settings (chunk
+length, Brain minimum-score slider, Brain/content mode), live process stages
+with an elapsed timer, and a clip feed with Brain score badges.

@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainClip Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================= GROQ KEY SCREEN ======================= -->
+<section id="screen-groq" class="gate-screen hidden">
+  <div class="gate-card fade-in">
+    <div class="brand-mark"><span class="brand-g">B</span><span class="brand-t">C</span></div>
+    <h1>Groq API Key</h1>
+    <p class="muted">You need a FREE Groq key (for AI, no card required). Enter it once and you won't be asked again.</p>
+    <input id="groq-key" class="input" placeholder="gsk_..." autocomplete="off" spellcheck="false">
+    <button id="groq-save-btn" class="btn btn-primary btn-block">Save &amp; Continue</button>
+    <button id="groq-signup-btn" class="btn btn-ghost btn-block">How to create a key? (console.groq.com)</button>
+    <div id="groq-msg" class="msg"></div>
+  </div>
+</section>
+
+<!-- ======================= MAIN APP ======================= -->
+<section id="screen-app" class="app-shell hidden">
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-head">
+      <button id="hamburger" class="icon-btn" title="Menu">☰</button>
+      <div class="brand-mini"><span class="brand-g">B</span><span class="brand-t">C</span><span class="brand-word">BrainClip Studio</span></div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-page="home"><span class="nav-ic">⌂</span><span class="nav-label">Home</span></button>
+      <button class="nav-item" data-page="clip"><span class="nav-ic">✂</span><span class="nav-label">New Clip</span></button>
+      <button class="nav-item" data-page="projects"><span class="nav-ic">▦</span><span class="nav-label">Projects</span></button>
+      <button class="nav-item" data-page="templates"><span class="nav-ic">◫</span><span class="nav-label">Templates</span></button>
+      <button class="nav-item" data-page="captions"><span class="nav-ic">Aa</span><span class="nav-label">Caption Styles</span></button>
+      <button class="nav-item" data-page="settings"><span class="nav-ic">⚙</span><span class="nav-label">Settings</span></button>
+      <button class="nav-item" data-page="live"><span class="nav-ic">🔴</span><span class="nav-label">Live Stream</span></button>
+      <button class="nav-item" data-page="editor"><span class="nav-ic">🎬</span><span class="nav-label">Editor</span></button>
+    </nav>
+    <div class="sidebar-foot">
+      <button id="theme-toggle" class="icon-btn theme-btn" title="Change theme">🌙</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <!-- ---- HOME ---- -->
+    <div class="page active" id="page-home">
+      <section class="home-hero">
+        <div class="home-hero-copy">
+          <div class="home-eyebrow">🧠 ENGAGEMENT BRAIN INSIDE</div>
+          <h1>Drop a long video.<br><span class="home-grad">Get viral clips.</span></h1>
+          <p>Paste one link — the Brain scores hook, emotion, pacing and payoff and picks only the most engaging moments, ready as Shorts/Reels with captions.</p>
+          <div class="home-quick">
+            <div class="home-quick-row">
+              <input id="home-src" class="input home-src" placeholder="Paste a YouTube link...">
+              <button id="home-browse" class="btn btn-secondary">📁 File</button>
+            </div>
+            <div class="home-modes" role="group" aria-label="Content mode">
+              <button class="home-chip active" data-home-mode="general">✨ General</button>
+              <button class="home-chip" data-home-mode="podcast">🎙️ Podcast</button>
+              <button class="home-chip" data-home-mode="gaming">🎮 Gaming</button>
+              <button class="home-chip" data-home-mode="stream">🔴 Stream</button>
+            </div>
+            <button id="home-create" class="btn btn-primary home-create">✂️ Create Clips →</button>
+            <div id="home-msg" class="home-msg"></div>
+          </div>
+        </div>
+        <div class="home-phone" aria-hidden="true">
+          <div class="home-phone-notch"></div>
+          <div class="home-phone-hook">PARENTS CREATE<br>THIS FEAR 😳</div>
+          <div class="home-phone-brain">🧠 Brain <b>86/100</b></div>
+          <div class="home-phone-cap">WATCH <span>TILL</span> THE END</div>
+          <div class="home-phone-bar"><i style="width:86%"></i></div>
+        </div>
+      </section>
+
+      <div id="setup-banner" class="banner">Setting up, please wait...</div>
+
+      <section class="home-stats">
+        <button class="home-stat" data-goto="projects"><span class="home-stat-ic">✂️</span><b id="stat-clips">–</b><small>Clips made</small></button>
+        <button class="home-stat" data-goto="projects"><span class="home-stat-ic">▦</span><b id="stat-projects">–</b><small>Projects</small></button>
+        <button class="home-stat" data-goto="templates"><span class="home-stat-ic">◫</span><b id="stat-templates">12</b><small>Templates</small></button>
+        <button class="home-stat" data-goto="captions"><span class="home-stat-ic">Aa</span><b id="stat-styles">28</b><small>Caption styles</small></button>
+      </section>
+
+      <section class="home-flow">
+        <div class="home-step"><span>1</span><div><b>Add a link</b><p>A YouTube link or your own video file.</p></div></div>
+        <div class="home-step-arrow">→</div>
+        <div class="home-step"><span>2</span><div><b>Brain scores it</b><p>Hook, emotion, pacing, payoff — weak clips are dropped.</p></div></div>
+        <div class="home-step-arrow">→</div>
+        <div class="home-step"><span>3</span><div><b>Post it</b><p>Vertical clips, captions, title + hashtags ready.</p></div></div>
+      </section>
+
+      <section class="home-section">
+        <div class="home-section-head"><h3>⚡ Quick Templates</h3><button class="btn btn-ghost" data-goto="templates">All templates →</button></div>
+        <div id="home-templates" class="home-strip"></div>
+      </section>
+
+      <section class="home-section">
+        <div class="home-section-head"><h3>Aa Caption Styles</h3><button class="btn btn-ghost" data-goto="captions">All 28 styles →</button></div>
+        <div id="home-captions" class="home-strip"></div>
+      </section>
+
+      <div class="home-two">
+        <section class="home-section home-panel">
+          <div class="home-section-head"><h3>🕘 Recent Projects</h3><button class="btn btn-ghost" id="home-open-folder">Output folder →</button></div>
+          <div id="home-recent" class="home-recent"><p class="muted">Loading...</p></div>
+        </section>
+        <section class="home-section home-panel">
+          <div class="home-section-head"><h3>🧠 How does the Brain Score work?</h3><span class="home-demo-tag">Demo score</span></div>
+          <div class="home-brain-demo">
+            <div class="brain-bar-row"><span>Hook</span><div class="brain-bar"><i style="width:92%"></i></div><b>92</b></div>
+            <div class="brain-bar-row"><span>Emotion</span><div class="brain-bar"><i style="width:84%"></i></div><b>84</b></div>
+            <div class="brain-bar-row"><span>Pacing</span><div class="brain-bar"><i style="width:78%"></i></div><b>78</b></div>
+            <div class="brain-bar-row"><span>Payoff</span><div class="brain-bar"><i style="width:88%"></i></div><b>88</b></div>
+            <div class="brain-bar-row"><span>Audio</span><div class="brain-bar"><i style="width:81%"></i></div><b>81</b></div>
+            <div class="brain-bar-row"><span>Motion</span><div class="brain-bar"><i style="width:69%"></i></div><b>69</b></div>
+            <div class="brain-bar-row"><span>Loop</span><div class="brain-bar"><i style="width:74%"></i></div><b>74</b></div>
+          </div>
+          <p class="muted home-brain-note">Every clip gets a 0–100 score plus reasons, warnings and fixes. Weak-hook or dead-air clips sink to the bottom.</p>
+          <button class="btn btn-secondary" data-goto="clip">Create clips with the Brain →</button>
+        </section>
+      </div>
+    </div>
+
+    <!-- ---- NEW CLIP ---- -->
+    <div class="page" id="page-clip">
+      <h1 class="page-title">New Clip</h1>
+
+      <div class="card">
+        <h3>1. Video</h3>
+        <div class="row">
+          <input id="src" class="input" placeholder="Paste a YouTube link, or choose a video file...">
+          <button id="browse-btn" class="btn btn-secondary">Choose a video file...</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>2. Options</h3>
+        <div class="grid">
+          <label class="field"><span>Number of clips</span>
+            <input id="opt-n" type="number" class="input" min="1" max="10" value="4"></label>
+          <label class="field"><span>Min length (sec)</span>
+            <input id="opt-min" type="number" class="input" min="10" max="180" value="50"></label>
+          <label class="field"><span>Max length (sec)</span>
+            <input id="opt-max" type="number" class="input" min="10" max="180" value="60"></label>
+          <label class="field"><span>Aspect Ratio</span>
+            <select id="opt-ratio" class="input">
+              <option value="9:16">9:16 — Vertical (Shorts/Reels)</option>
+              <option value="16:9">16:9 — Horizontal (YouTube)</option>
+              <option value="1:1">1:1 — Square (Instagram)</option>
+              <option value="4:5">4:5 — Portrait (Instagram Feed)</option>
+            </select></label>
+          <label class="field"><span>Layout</span>
+            <select id="opt-layout" class="input">
+              <option value="stack">Title on top + clip in the middle (best)</option>
+              <option value="fill">Clip full screen (crop)</option>
+              <option value="blur">Clip in the middle + blurred background</option>
+            </select></label>
+          <label class="field"><span>Title</span>
+            <select id="opt-title" class="input">
+              <option value="on">Title on screen</option>
+              <option value="off">No title</option>
+            </select></label>
+          <label class="field" style="flex-direction:row;align-items:center;justify-content:space-between">
+            <span>Captions</span>
+            <label class="toggle-switch">
+              <input type="checkbox" id="opt-captions-on" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </label>
+          <label class="field" id="caption-style-field"><span>Caption style</span>
+            <select id="opt-caption" class="input"></select></label>
+          <label class="field"><span>Transcript accuracy</span>
+            <select id="opt-model" class="input">
+              <option value="base">Normal - fast</option>
+              <option value="small">Better - slow</option>
+            </select></label>
+          <label class="field" style="grid-column:1/-1"><span>Post caption (optional - campaign tag here, auto-filled from template)</span>
+            <input id="opt-post-caption" class="input" placeholder="e.g. Watch till the end! @brand #hashtag"></label>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button id="save-template-btn" class="btn btn-secondary">⭐ Save current settings as a template</button>
+          <span id="template-applied" class="muted"></span>
+        </div>
+      </div>
+
+      <div class="card" id="brain-card">
+        <h3>3. Engagement Brain 🧠</h3>
+        <p class="muted">Every clip is scored on hook, emotion, pacing, payoff, audio and motion, and only engaging clips stay on top.</p>
+        <div class="grid">
+          <label class="field"><span>Brain mode</span>
+            <select id="opt-brain-mode" class="input">
+              <option value="balanced" selected>Balanced (recommended)</option>
+              <option value="quality">Quality - strong clips only</option>
+              <option value="quantity">Quantity - keep all clips</option>
+              <option value="off">Off - old method</option>
+            </select></label>
+          <label class="field"><span>Content type</span>
+            <select id="opt-brain-preset" class="input">
+              <option value="balanced" selected>General</option>
+              <option value="podcast">Podcast / Talk</option>
+              <option value="gaming">Gaming</option>
+              <option value="stream">Live Stream</option>
+              <option value="reaction">Reaction</option>
+            </select></label>
+          <label class="field"><span>Minimum Brain score (0 = auto)</span>
+            <input id="opt-min-score" type="number" class="input" min="0" max="100" value="0"></label>
+        </div>
+        <div class="brain-toggles">
+          <label class="brain-toggle"><input type="checkbox" id="opt-remove-pauses" checked>
+            <span><b>Silence Remover</b><small>Cut long pauses (&gt;0.7s) to tighten the clip</small></span></label>
+          <label class="brain-toggle"><input type="checkbox" id="opt-remove-fillers">
+            <span><b>Filler Remover</b><small>Also cut um / uh words (can sound a bit choppy)</small></span></label>
+          <label class="brain-toggle"><input type="checkbox" id="opt-face-zoom">
+            <span><b>Face Zoom / Speaker Focus</b><small>Zoom in on the speaker's face; centre punch-in if no face is found</small></span></label>
+        </div>
+        <div class="grid">
+          <label class="field"><span>Content Mode 🎬</span>
+            <select id="opt-content-mode" class="input">
+              <option value="general" selected>General - classic style</option>
+              <option value="podcast">🎙️ Podcast - camera switches to whoever is speaking</option>
+              <option value="gaming">🎮 Gaming - facecam corner + gameplay</option>
+              <option value="stream">🔴 Stream - large facecam split</option>
+            </select></label>
+          <label class="field"><span>Facecam corner (Gaming)</span>
+            <select id="opt-facecam-corner" class="input">
+              <option value="tr" selected>Top Right</option><option value="tl">Top Left</option>
+              <option value="br">Bottom Right</option><option value="bl">Bottom Left</option>
+            </select></label>
+          <label class="field"><span>Facecam split (Stream)</span>
+            <select id="opt-stream-split" class="input">
+              <option value="top" selected>Facecam on top, game below</option>
+              <option value="bottom">Game on top, facecam below</option>
+            </select></label>
+        </div>
+        <div class="brain-toggles">
+          <label class="brain-toggle"><input type="checkbox" id="opt-speaker-switch" checked>
+            <span><b>Speaker Switching (Podcast)</b><small>Camera follows whoever is speaking - viral podcast style</small></span></label>
+          <label class="brain-toggle"><input type="checkbox" id="opt-peak-zoom" checked>
+            <span><b>Peak Punch Zoom</b><small>Zoom-in punch on emotion/kill moments</small></span></label>
+          <label class="brain-toggle"><input type="checkbox" id="opt-chat-hook">
+            <span><b>Chat Hook Overlay (Stream)</b><small>Show hook text chat-style on top</small></span></label>
+        </div>
+        <p class="muted brain-note">Auto ON: Best Start Finder (strongest hook second) · Hook Rewrite (3 options) · Retention Graph on every clip. Selecting a mode also tunes the Brain weights to that style.</p>
+      </div>
+
+      <div class="run-bar">
+        <button id="start-btn" class="btn btn-primary" disabled>START - Create clips</button>
+        <button id="stop-btn" class="btn btn-danger" disabled>Stop</button>
+        <button id="open-folder-btn" class="btn btn-ghost">Open output folder</button>
+        <span id="run-status" class="run-status">Setting up...</span>
+      </div>
+      <div id="progressbar" class="progressbar"><div class="progressbar-fill"></div></div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="log">Progress</button>
+        <button class="tab-btn" data-tab="results">Results</button>
+      </div>
+      <div class="tab-panel active" id="tab-log">
+        <pre id="log-box" class="log-box"></pre>
+      </div>
+      <div class="tab-panel" id="tab-results">
+        <div id="results-box" class="results-box"><p class="muted">No results yet.</p></div>
+      </div>
+    </div>
+
+    <!-- ---- PROJECTS ---- -->
+    <div class="page" id="page-projects">
+      <h1 class="page-title">Projects</h1>
+      <div class="card">
+        <p class="muted">Every run's output is saved in the folder below with a timestamp name.</p>
+        <button id="open-folder-btn2" class="btn btn-secondary">Open output folder</button>
+      </div>
+      <div class="card">
+        <h3>🎬 Project clips — Edit</h3>
+        <p class="muted">Pick a recent project and its clips will appear here. Tap ✏️ Edit to open a clip in the Editor — move captions, title and camera, then export again.</p>
+        <div id="projects-list" class="home-recent"><p class="muted">Loading...</p></div>
+        <div id="project-clips" class="project-clips"></div>
+      </div>
+    </div>
+
+    <!-- ---- TEMPLATES ---- -->
+    <div class="page" id="page-templates">
+      <h1 class="page-title">Templates</h1>
+      <p class="muted page-sub">One click sets the full style - mode, captions, Brain, title, everything. Apply it, add a link, hit START.</p>
+      <div id="template-grid" class="template-grid"></div>
+      <h3 style="margin:22px 0 10px">⭐ My Templates</h3>
+      <div id="custom-template-grid" class="template-grid"></div>
+      <p id="custom-template-empty" class="muted">No custom templates yet. Set up your settings on the New Clip page and tap "Save current settings as a template".</p>
+    </div>
+
+    <!-- ---- CAPTION STYLES ---- -->
+    <div class="page" id="page-captions">
+      <h1 class="page-title">Caption Styles</h1>
+      <p class="muted page-sub">28 styles with live preview. All styles are unlocked - click one to select it in New Clip.</p>
+      <div id="caption-gallery" class="caption-gallery"></div>
+    </div>
+
+    <!-- ---- SETTINGS ---- -->
+    <div class="page" id="page-settings">
+      <h1 class="page-title">Settings</h1>
+      <div class="card">
+        <h3>Groq API Key</h3>
+        <div class="row">
+          <input id="set-groq-key" class="input" placeholder="gsk_..." type="password">
+          <button id="set-groq-save" class="btn btn-secondary">Save</button>
+        </div>
+        <div id="set-groq-msg" class="msg"></div>
+      </div>
+      <div class="card">
+        <h3>🎨 Appearance</h3>
+        <div class="appearance-grid">
+          <div>
+            <label class="field"><span>Theme</span>
+              <div class="row">
+                <button class="btn btn-secondary" data-theme-set="dark">🌙 Dark</button>
+                <button class="btn btn-secondary" data-theme-set="light">☀ Light</button>
+              </div></label>
+            <label class="field"><span>Accent color</span>
+              <div class="row" id="accent-swatches">
+                <button class="swatch" data-accent="#7c3aed" style="background:linear-gradient(135deg,#7c3aed,#06b6d4)" title="Electric Violet (default)"></button>
+                <button class="swatch" data-accent="#ff6b4a" style="background:#ff6b4a" title="Coral"></button>
+                <button class="swatch" data-accent="#06b6d4" style="background:#06b6d4" title="Cyan"></button>
+                <button class="swatch" data-accent="#22c55e" style="background:#22c55e" title="Green"></button>
+                <button class="swatch" data-accent="#f59e0b" style="background:#f59e0b" title="Amber"></button>
+                <button class="swatch" data-accent="#ec4899" style="background:#ec4899" title="Pink"></button>
+                <input type="color" id="app-accent" value="#7c3aed" title="Custom color">
+              </div></label>
+            <label class="field"><span>App font size <b id="app-fontsize-val">14px</b></span>
+              <input type="range" id="app-fontsize" min="12" max="18" value="14"></label>
+            <label class="brain-toggle"><input type="checkbox" id="app-compact">
+              <span><b>Compact sidebar</b><small>Icons only, more room for clips</small></span></label>
+          </div>
+          <div>
+            <label class="field"><span>Caption color</span>
+              <div class="row"><input type="color" id="app-caption-color" value="#ffffff">
+              <button class="btn btn-ghost" id="app-caption-color-reset">Style default</button></div></label>
+            <label class="field"><span>Caption size <b id="app-caption-size-val">100%</b></span>
+              <input type="range" id="app-caption-size" min="60" max="160" value="100"></label>
+            <label class="field"><span>Caption position (top ↔ bottom) <b id="app-caption-y-val">Auto</b></span>
+              <input type="range" id="app-caption-y" min="0" max="92" value="0"></label>
+            <label class="field"><span>Hook title color</span>
+              <div class="row"><input type="color" id="app-title-color" value="#ffffff">
+              <button class="btn btn-ghost" id="app-title-color-reset">Default</button></div></label>
+            <label class="field"><span>Hook title size <b id="app-title-size-val">100%</b></span>
+              <input type="range" id="app-title-size" min="60" max="160" value="100"></label>
+          </div>
+          <div class="appearance-preview">
+            <div class="preview-phone">
+              <div class="preview-hook" id="preview-hook">PARENTS CREATE THIS FEAR 😳</div>
+              <div class="preview-caption" id="preview-caption">WATCH <span class="preview-active">TILL</span> THE END</div>
+            </div>
+            <p class="hint" style="text-align:center">Live preview - how the export will look</p>
+          </div>
+        </div>
+      </div>
+      <div class="card"><p class="muted">BrainClip Studio &middot; v12</p></div>
+    </div>
+
+
+    <div class="page" id="page-live">
+      <section class="live-hero">
+        <div class="live-hero-main">
+          <div class="live-badge"><span class="live-dot"></span> LIVE</div>
+          <h1>Live Stream Dashboard</h1>
+          <p>While the stream runs, the Brain catches the best moments — every chunk auto-clipped, with a score.</p>
+          <div class="live-platforms" id="live-platforms">
+            <button type="button" class="live-chip" data-platform="youtube">▶ YouTube</button>
+            <button type="button" class="live-chip" data-platform="twitch">🟣 Twitch</button>
+            <button type="button" class="live-chip" data-platform="kick">🟢 Kick</button>
+            <span class="live-detect" id="live-detect">Add a URL — platform auto-detects</span>
+          </div>
+          <label class="field live-url-field"><span>Stream URL</span>
+            <input type="text" id="live-url" class="input live-url-input" placeholder="https://youtube.com/watch?v=...  ·  twitch.tv/channel  ·  kick.com/channel">
+          </label>
+          <p class="hint">The app captures every chunk and clips appear in real time. Some streams are restricted — if you get an error, use the recorded link after the stream.</p>
+          <div class="live-actions">
+            <button class="btn live-start" id="live-start-btn">⏺ Start Live Capture</button>
+            <button class="btn btn-secondary" id="live-stop-btn" disabled>⏹ Stop / Cancel</button>
+          </div>
+        </div>
+        <div class="live-stats">
+          <div class="live-stat"><strong id="live-stat-clips">0</strong><span>Clips this session</span></div>
+          <div class="live-stat"><strong id="live-stat-score">—</strong><span>Avg Brain score</span></div>
+          <div class="live-stat"><strong id="live-stat-uptime">00:00</strong><span>Session uptime</span></div>
+          <div class="live-stat"><strong id="live-stat-chunk">—</strong><span>Current chunk</span></div>
+        </div>
+      </section>
+
+      <div class="live-grid">
+        <div class="card live-card">
+          <h3>🎛️ Auto-Clip Settings</h3>
+          <div class="grid">
+            <label class="field"><span>Clips per chunk</span>
+              <input id="live-opt-n" type="number" class="input" min="1" max="10" value="3"></label>
+            <label class="field"><span>Chunk length</span>
+              <select id="live-opt-chunk" class="input">
+                <option value="3">3 min — fast clips</option>
+                <option value="5" selected>5 min — balanced</option>
+                <option value="10">10 min — more context</option>
+              </select></label>
+            <label class="field"><span>Min clip length (sec)</span>
+              <input id="live-opt-min" type="number" class="input" min="10" max="180" value="30"></label>
+            <label class="field"><span>Max clip length (sec)</span>
+              <input id="live-opt-max" type="number" class="input" min="10" max="180" value="90"></label>
+            <label class="field live-slider-field"><span>Brain min score: <strong id="live-min-score-val">50</strong></span>
+              <input id="live-opt-min-score" type="range" min="0" max="90" step="5" value="50"></label>
+            <label class="field"><span>Brain mode</span>
+              <select id="live-opt-brain-mode" class="input">
+                <option value="quality">Quality — best only</option>
+                <option value="balanced" selected>Balanced</option>
+                <option value="quantity">Quantity — more clips</option>
+                <option value="off">Off</option>
+              </select></label>
+          </div>
+        </div>
+
+        <div class="card live-card">
+          <h3>📐 Format &amp; Quality</h3>
+          <div class="grid">
+            <label class="field"><span>Content mode</span>
+              <select id="live-opt-content-mode" class="input">
+                <option value="stream" selected>🔴 Stream — facecam split</option>
+                <option value="gaming">🎮 Gaming — facecam corner</option>
+                <option value="podcast">🎙️ Podcast — speaker switch</option>
+                <option value="general">✨ General</option>
+              </select></label>
+            <label class="field"><span>Aspect Ratio</span>
+              <select id="live-opt-ratio" class="input">
+                <option value="9:16">9:16 — Vertical (Shorts/Reels)</option>
+                <option value="16:9">16:9 — Horizontal (YouTube)</option>
+                <option value="1:1">1:1 — Square (Instagram)</option>
+                <option value="4:5">4:5 — Portrait (Instagram Feed)</option>
+              </select></label>
+            <label class="field"><span>Layout</span>
+              <select id="live-opt-layout" class="input">
+                <option value="stack">Title on top + clip in the middle (best)</option>
+                <option value="fill">Clip full screen (crop)</option>
+                <option value="blur">Clip in the middle + blurred background</option>
+              </select></label>
+            <label class="field"><span>Title</span>
+              <select id="live-opt-title" class="input">
+                <option value="on">Title on screen</option>
+                <option value="off">No title</option>
+              </select></label>
+            <label class="field"><span>Transcript accuracy</span>
+              <select id="live-opt-model" class="input">
+                <option value="base">Normal - fast</option>
+                <option value="small">Better - slow</option>
+              </select></label>
+            <label class="field" style="flex-direction:row;align-items:center;justify-content:space-between">
+              <span>Captions</span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="live-opt-captions-on" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </label>
+            <label class="field" id="live-caption-style-field"><span>Caption style</span>
+              <select id="live-opt-caption" class="input"></select></label>
+          </div>
+          <div class="live-quick-styles" id="live-quick-styles" aria-label="Caption style quick pick"></div>
+        </div>
+      </div>
+
+      <div class="card live-card live-process">
+        <div class="live-process-head">
+          <h3>⚙️ Live Process</h3>
+          <span class="live-elapsed" id="live-elapsed">Elapsed 00:00</span>
+        </div>
+        <ol class="live-stages" id="live-stages">
+          <li data-stage="resolve">Stream link</li>
+          <li data-stage="record">Recording chunk</li>
+          <li data-stage="transcribe">Transcript</li>
+          <li data-stage="brain">Brain scoring</li>
+          <li data-stage="cut">Cutting clips</li>
+          <li data-stage="ready">Clips ready</li>
+        </ol>
+        <div id="live-status" class="run-status">No live capture running yet.</div>
+        <div id="live-progressbar" class="progressbar idle"><div class="progressbar-fill"></div></div>
+        <pre id="live-log-box" class="log-box live-log"></pre>
+      </div>
+
+      <div class="card live-card">
+        <h3>🎬 Live Clip Feed</h3>
+        <div id="live-results-box" class="live-feed muted">No clips yet — start live capture and clips will appear here with score badges.</div>
+      </div>
+    </div>
+
+
+
+    <!-- ---- EDITOR (v12 pro timeline editor, Concat/CapCut-style layout, original code) ---- -->
+    <div class="page" id="page-editor">
+      <div class="ed-pro">
+        <!-- top bar -->
+        <div class="ed-topbar">
+          <button class="btn btn-ghost ed-top-btn" id="ed-back-btn" title="Back">← Back</button>
+          <div class="ed-top-title">
+            <b>🎬 Clip Editor</b>
+            <span id="ed-clip-name">No clip selected — tap ✏️ Edit in Results or Projects.</span>
+          </div>
+          <div class="ed-top-actions">
+            <button class="btn btn-ghost ed-top-btn" id="ed-undo-btn" title="Undo (Ctrl+Z)" disabled>↩ Undo</button>
+            <button class="btn btn-ghost ed-top-btn" id="ed-redo-btn" title="Redo (Ctrl+Y)" disabled>↪ Redo</button>
+            <button class="btn btn-primary ed-export-big" id="ed-export-btn" disabled>⬇ Export</button>
+          </div>
+        </div>
+
+        <div class="ed-workspace">
+          <!-- left tools rail -->
+          <nav class="ed-rail" id="ed-rail">
+            <button class="ed-tool active" data-ed-tool="media"><span>🎞️</span>Media</button>
+            <button class="ed-tool" data-ed-tool="text"><span>T</span>Text</button>
+            <button class="ed-tool" data-ed-tool="captions"><span>Aa</span>Captions</button>
+            <button class="ed-tool" data-ed-tool="audio"><span>🔊</span>Audio</button>
+            <button class="ed-tool" data-ed-tool="adjust"><span>🎥</span>Adjust</button>
+            <button class="ed-tool" data-ed-tool="speed"><span>⏩</span>Speed</button>
+          </nav>
+
+          <!-- properties panel -->
+          <aside class="ed-props" id="ed-props">
+            <section class="ed-panel active" data-ed-panel="media">
+              <h3>🎞️ Media</h3>
+              <div class="ed-media-info" id="ed-media-info">Load a clip — details will appear here.</div>
+              <h4>✂️ Trim &amp; Sections</h4>
+              <label class="field"><span>Start trim: <b id="ed-trim-start-val">0.0s</b></span>
+                <input type="range" id="ed-trim-start" min="0" max="10" step="0.1" value="0"></label>
+              <label class="field"><span>End trim: <b id="ed-trim-end-val">0.0s</b></span>
+                <input type="range" id="ed-trim-end" min="0" max="10" step="0.1" value="10"></label>
+              <label class="brain-toggle"><input type="checkbox" id="ed-cut-on">
+                <span><b>Cut out a middle section</b><small>Tap ✂ Split on the timeline or set the range below</small></span></label>
+              <label class="field"><span>Cut start: <b id="ed-cut-start-val">0.0s</b></span>
+                <input type="range" id="ed-cut-start" min="0" max="10" step="0.1" value="0"></label>
+              <label class="field"><span>Cut end: <b id="ed-cut-end-val">0.0s</b></span>
+                <input type="range" id="ed-cut-end" min="0" max="10" step="0.1" value="0"></label>
+              <p class="hint">You can also trim by dragging the handles at the edges of the video track on the timeline.</p>
+            </section>
+
+            <section class="ed-panel" data-ed-panel="text">
+              <h3>T Text</h3>
+              <h4>🪝 Hook Title</h4>
+              <label class="brain-toggle"><input type="checkbox" id="ed-title-on" checked>
+                <span><b>Title on screen</b><small>Drag in the preview to move it</small></span></label>
+              <label class="field"><span>Title text</span>
+                <input type="text" id="ed-title" class="input" placeholder="Type a hook title..."></label>
+              <div class="row">
+                <label class="field" style="flex:1"><span>Color</span>
+                  <input type="color" id="ed-title-color" value="#ffffff"></label>
+                <label class="field" style="flex:2"><span>Size: <b id="ed-title-size-val">100%</b></span>
+                  <input type="range" id="ed-title-size" min="50" max="200" step="5" value="100"></label>
+              </div>
+              <h4>🏷️ Text Sticker / Logo Text</h4>
+              <label class="field"><span>Sticker text (@handle, brand)</span>
+                <input type="text" id="ed-sticker" class="input" placeholder="@yourhandle"></label>
+              <div class="row">
+                <label class="field" style="flex:1"><span>Color</span>
+                  <input type="color" id="ed-sticker-color" value="#ffd700"></label>
+                <label class="field" style="flex:2"><span>Size: <b id="ed-sticker-size-val">100%</b></span>
+                  <input type="range" id="ed-sticker-size" min="40" max="250" step="5" value="100"></label>
+              </div>
+              <p class="hint">Drag the title and sticker on the preview. Clicking the Title track on the timeline opens this panel.</p>
+            </section>
+
+            <section class="ed-panel" data-ed-panel="captions">
+              <h3>Aa Captions</h3>
+              <label class="brain-toggle"><input type="checkbox" id="ed-captions-on" checked>
+                <span><b>Captions on</b><small>Off = completely clean video, no captions</small></span></label>
+              <label class="field"><span>Caption style (28 styles)</span>
+                <select id="ed-caption-style" class="input"></select></label>
+              <div class="row">
+                <label class="field" style="flex:1"><span>Color</span>
+                  <input type="color" id="ed-caption-color" value="#ffffff"></label>
+                <label class="field" style="flex:2"><span>Size: <b id="ed-caption-size-val">100%</b></span>
+                  <input type="range" id="ed-caption-size" min="50" max="200" step="5" value="100"></label>
+              </div>
+              <label class="field"><span>Caption lines (one line = one caption, timing stays the same)</span>
+                <textarea id="ed-caption-lines" class="input ed-lines" rows="8" placeholder="Write one caption per line..."></textarea></label>
+              <label class="brain-toggle"><input type="checkbox" id="ed-blur-old">
+                <span><b>Blur old title/captions</b><small>Turn it on if the clip already has burned-in text — avoids double text</small></span></label>
+              <p class="hint">Click a caption block on the timeline — that line gets selected and the preview jumps to that moment. Captions can also be dragged in the preview.</p>
+            </section>
+
+            <section class="ed-panel" data-ed-panel="audio">
+              <h3>🔊 Audio</h3>
+              <label class="field"><span>Volume: <b id="ed-volume-val">100%</b></span>
+                <input type="range" id="ed-volume" min="0" max="200" step="5" value="100"></label>
+              <label class="brain-toggle"><input type="checkbox" id="ed-mute">
+                <span><b>Mute</b><small>Mute the clip audio</small></span></label>
+              <label class="field"><span>Background music (optional)</span>
+                <select id="ed-music" class="input"><option value="">No music</option></select></label>
+              <label class="field"><span>Music volume: <b id="ed-music-vol-val">30%</b></span>
+                <input type="range" id="ed-music-volume" min="0" max="100" step="5" value="30"></label>
+              <p class="hint">The Audio track below shows the waveform — loud parts = taller bars.</p>
+            </section>
+
+            <section class="ed-panel" data-ed-panel="adjust">
+              <h3>🎥 Adjust — Camera</h3>
+              <label class="field"><span>Zoom: <b id="ed-zoom-val">1.00×</b></span>
+                <input type="range" id="ed-zoom" min="1" max="2.5" step="0.05" value="1"></label>
+              <label class="field"><span>Camera left ↔ right: <b id="ed-panx-val">0</b></span>
+                <input type="range" id="ed-pan-x" min="-50" max="50" step="1" value="0"></label>
+              <label class="field"><span>Camera up ↔ down: <b id="ed-pany-val">0</b></span>
+                <input type="range" id="ed-pan-y" min="-50" max="50" step="1" value="0"></label>
+              <p class="hint">Speaker out of frame? Increase zoom, then pan to move the camera. Preview updates live.</p>
+            </section>
+
+            <section class="ed-panel" data-ed-panel="speed">
+              <h3>⏩ Speed</h3>
+              <label class="field"><span>Clip speed</span>
+                <select id="ed-speed" class="input">
+                  <option value="0.75">0.75× slow</option>
+                  <option value="1" selected>1× normal</option>
+                  <option value="1.25">1.25× fast</option>
+                  <option value="1.5">1.5× faster</option>
+                </select></label>
+              <p class="hint">Changing speed auto-adjusts caption timing in the export. Trim/cut is in the Media panel.</p>
+            </section>
+          </aside>
+
+          <!-- center preview -->
+          <div class="ed-preview-col">
+            <div class="editor-stage" id="ed-stage">
+              <video id="ed-video" playsinline preload="metadata"></video>
+              <div class="ed-safe hidden" id="ed-safe"><span>Safe zone</span></div>
+              <div class="ed-overlay ed-title-ov" id="ed-title-ov" title="Drag to move">HOOK TITLE</div>
+              <div class="ed-overlay ed-cap-ov" id="ed-cap-ov" title="Drag to move">CAPTION HERE</div>
+              <div class="ed-overlay ed-sticker-ov hidden" id="ed-sticker-ov" title="Drag to move">@yourhandle</div>
+              <div class="ed-empty" id="ed-empty">🎬<br>Tap ✏️ Edit in<br>Results / Projects</div>
+            </div>
+            <div class="editor-transport">
+              <button class="btn btn-secondary ed-trans-btn" id="ed-skip-back" title="5s back (←)">⏮</button>
+              <button class="btn btn-secondary" id="ed-play-btn" disabled>▶ Play</button>
+              <button class="btn btn-secondary ed-trans-btn" id="ed-skip-fwd" title="5s forward (→)">⏭</button>
+              <input type="range" id="ed-seek" min="0" max="100" step="0.1" value="0">
+              <span id="ed-time" class="muted">0.0 / 0.0s</span>
+              <label class="ed-safe-toggle"><input type="checkbox" id="ed-safe-on"> Safe zone</label>
+            </div>
+            <div class="card editor-card ed-progress-card hidden" id="ed-progress-card">
+              <div class="live-process-head"><h3>⬇ Export</h3><span class="live-elapsed" id="ed-elapsed">Elapsed 00:00</span></div>
+              <div id="ed-status" class="run-status">Ready</div>
+              <div class="progressbar idle" id="ed-progressbar"><div class="progressbar-fill" id="ed-progress-fill"></div></div>
+              <div id="ed-done" class="hidden">
+                <p class="brain-line">✅ Edited clip ready: <b id="ed-done-name"></b></p>
+                <div class="row">
+                  <button class="btn btn-secondary" id="ed-open-folder">📂 Open folder</button>
+                  <button class="btn btn-secondary" id="ed-edit-again">✏️ Edit this one again</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- bottom multi-track timeline -->
+        <div class="ed-tl-dock">
+          <div class="ed-tl-toolbar">
+            <button class="btn btn-secondary ed-tl-btn" id="ed-split-btn" title="Set middle-cut start/end at the playhead">✂ Split at playhead</button>
+            <span class="muted ed-tl-hint" id="ed-split-hint">Split: first click = cut start, second = cut end</span>
+            <span class="ed-tl-spacer"></span>
+            <span class="muted" id="ed-tl-start">0s</span>
+            <label class="ed-tl-zoomlab">Timeline zoom
+              <input type="range" id="ed-tl-zoom" min="100" max="400" step="10" value="100"></label>
+            <button class="btn btn-ghost ed-tl-btn" id="ed-tl-fit">Fit</button>
+            <span class="muted" id="ed-tl-end">0s</span>
+          </div>
+          <div class="ed-tl-scroll" id="ed-tl-scroll">
+            <div class="ed-tl-inner" id="ed-tl-inner">
+              <div class="ed-tl-row ed-ruler-row">
+                <div class="ed-track-label">⏱ Time</div>
+                <div class="ed-ruler" id="ed-ruler"></div>
+              </div>
+              <div class="ed-timeline" id="ed-timeline">
+                <div class="ed-tl-row">
+                  <div class="ed-track-label">T Title</div>
+                  <div class="ed-lane ed-lane-title" id="ed-track-title"></div>
+                </div>
+                <div class="ed-tl-row">
+                  <div class="ed-track-label">Aa Captions</div>
+                  <div class="ed-lane ed-lane-captions" id="ed-track-captions"></div>
+                </div>
+                <div class="ed-tl-row">
+                  <div class="ed-track-label">🎞 Video</div>
+                  <div class="ed-lane ed-lane-video" id="ed-track-video">
+                    <div class="ed-filmstrip" id="ed-filmstrip"></div>
+                    <div class="ed-tl-keep" id="ed-tl-keep"></div>
+                    <div class="ed-tl-dim" id="ed-tl-dim-l"></div>
+                    <div class="ed-tl-dim" id="ed-tl-dim-r"></div>
+                    <div class="ed-tl-cut hidden" id="ed-tl-cut"></div>
+                    <div class="ed-trim-handle" id="ed-trim-handle-l" title="Drag to trim start">◂</div>
+                    <div class="ed-trim-handle" id="ed-trim-handle-r" title="Drag to trim end">▸</div>
+                  </div>
+                </div>
+                <div class="ed-tl-row">
+                  <div class="ed-track-label">🔊 Audio</div>
+                  <div class="ed-lane ed-lane-audio" id="ed-track-audio"></div>
+                </div>
+              </div>
+              <div class="ed-tl-playhead" id="ed-tl-playhead"><span class="ed-ph-knob"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</section>
+
+<!-- ======================= BLOCKED / DOWNLOAD DIALOG ======================= -->
+<div id="blocked-modal" class="modal hidden">
+  <div class="modal-card">
+    <h3 id="blocked-title">Video could not be downloaded</h3>
+    <p id="blocked-msg" class="muted"></p>
+    <div class="row">
+      <input id="blocked-path" class="input" placeholder="Path to the downloaded video...">
+      <button id="blocked-browse" class="btn btn-secondary">Browse...</button>
+    </div>
+    <div class="row">
+      <button id="blocked-go" class="btn btn-primary">Start - make clips from this video</button>
+      <button id="blocked-retry" class="btn btn-ghost">Retry with browser login</button>
+      <button id="blocked-cancel" class="btn btn-ghost">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

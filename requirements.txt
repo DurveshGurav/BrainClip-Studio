@@ -1,0 +1,7 @@
+yt-dlp[default]
+deno
+faster-whisper
+imageio-ffmpeg
+requests
+numpy
+opencv-python-headless<5
