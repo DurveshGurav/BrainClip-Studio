@@ -50,6 +50,42 @@ Everything runs locally on your Windows PC. The only online call is to Groq's fr
 
 ---
 
+## 🖥️ Interface Preview
+
+A look at every main screen and mode, so you know the interface before you install:
+
+### 🏠 Home — paste a link, pick a mode, create clips
+
+![BrainClip Studio Home dashboard](docs/home.svg)
+
+### 🎙️ Podcast Mode &nbsp;·&nbsp; 🎮 Gaming Mode
+
+| Podcast — camera cuts to whoever is talking | Gaming — facecam overlay + peak punch-in zoom |
+|---|---|
+| ![Podcast mode with active-speaker camera and Brain score](docs/podcast-mode.svg) | ![Gaming mode with facecam corner overlay and peak detection](docs/gaming-mode.svg) |
+
+### 🔴 Live Stream Dashboard
+
+Auto-clip YouTube / Twitch / Kick streams while they run — session stats, auto-clip settings, live process, and a clip feed with Brain score badges.
+
+![Live Stream dashboard with auto-clip settings and clip feed](docs/live-dashboard.svg)
+
+### 🎬 Timeline Editor
+
+CapCut-style multi-track editor: drag the caption, title, and camera; trim and split on the timeline; export the edited clip.
+
+![Timeline editor with title, caption, video and audio tracks](docs/editor.svg)
+
+### 🎨 Templates &nbsp;·&nbsp; 💬 Caption Styles
+
+| 12 one-click templates (+ save your own) | 28 caption styles with live preview |
+|---|---|
+| ![Templates gallery](docs/templates.svg) | ![Caption Styles gallery](docs/caption-styles.svg) |
+
+> Interface previews above are illustrated mockups of the real screens (same layout, colors, and controls).
+
+---
+
 ## 🧠 The Engagement Brain
 
 Every candidate clip is analyzed on seven signals and given a final score

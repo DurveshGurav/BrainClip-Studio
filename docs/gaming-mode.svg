@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#083344"/></linearGradient></defs>
+<rect width="1200" height="675" fill="#0c0d12"/>
+<rect x="0" y="0" width="210" height="675" fill="#12131a"/>
+<rect x="24" y="24" width="38" height="38" rx="10" fill="url(#g)"/><text x="43" y="50" font-size="20" text-anchor="middle">🧠</text>
+<text x="72" y="42" fill="#fff" font-size="17" font-weight="700">BrainClip</text><text x="72" y="60" fill="#9ca3af" font-size="12">Studio</text>
+<text x="34" y="105" fill="#cbd5e1" font-size="15" font-weight="400">Home</text>
+<rect x="16" y="129" width="178" height="36" rx="10" fill="url(#g)"/>
+<text x="34" y="151" fill="#fff" font-size="15" font-weight="700">New Clip</text>
+<text x="34" y="197" fill="#cbd5e1" font-size="15" font-weight="400">Projects</text>
+<text x="34" y="243" fill="#cbd5e1" font-size="15" font-weight="400">Templates</text>
+<text x="34" y="289" fill="#cbd5e1" font-size="15" font-weight="400">Caption Styles</text>
+<text x="34" y="335" fill="#cbd5e1" font-size="15" font-weight="400">Settings</text>
+<text x="34" y="381" fill="#cbd5e1" font-size="15" font-weight="400">Live Stream</text>
+<rect x="24" y="610" width="76" height="34" rx="17" fill="#1f2937"/><circle cx="42" cy="627" r="12" fill="url(#g)"/><text x="42" y="632" font-size="12" text-anchor="middle">🌙</text><text x="72" y="632" font-size="13">☀️</text>
+<text x="245" y="58" fill="#fff" font-size="30" font-weight="800">Gaming Mode</text>
+<text x="245" y="84" fill="#9ca3af" font-size="15">Facecam stays visible. Peak moments get the punch-in zoom.</text>
+<rect x="300" y="120" width="500" height="420" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="316" y="136" width="468" height="388" rx="14" fill="url(#hero)"/>
+<text x="550" y="300" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">🎮 GAMEPLAY</text>
+<text x="550" y="334" fill="#a5f3fc" font-size="15" font-weight="400" text-anchor="middle">peak moment detected</text>
+<rect x="640" y="150" width="128" height="96" rx="12" fill="#111827" stroke="#7c3aed" stroke-width="3"/><circle cx="704" cy="188" r="22" fill="#fcd9b8"/><text x="704" y="232" fill="#fff" font-size="12" text-anchor="middle">FACECAM</text>
+<rect x="360" y="452" width="380" height="42" rx="10" fill="#000" opacity="0.6"/>
+<text x="550" y="479" fill="#fde047" font-size="17" font-weight="800" text-anchor="middle">NO WAY that just happened!</text>
+<rect x="835" y="120" width="330" height="420" rx="16" fill="#171923" stroke="#262a3a"/>
+<text x="865" y="160" fill="#fff" font-size="20" font-weight="700" text-anchor="start">Peak detection</text>
+<text x="865" y="205" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Audio spike</text>
+<text x="1135" y="205" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">94</text>
+<rect x="865" y="213" width="270" height="9" rx="4" fill="#262a3a"/><rect x="865" y="213" width="254" height="9" rx="4" fill="url(#g)"/>
+<text x="865" y="257" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Motion</text>
+<text x="1135" y="257" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">89</text>
+<rect x="865" y="265" width="270" height="9" rx="4" fill="#262a3a"/><rect x="865" y="265" width="240" height="9" rx="4" fill="url(#g)"/>
+<text x="865" y="309" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Emotion</text>
+<text x="1135" y="309" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">91</text>
+<rect x="865" y="317" width="270" height="9" rx="4" fill="#262a3a"/><rect x="865" y="317" width="246" height="9" rx="4" fill="url(#g)"/>
+<text x="865" y="361" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Hook</text>
+<text x="1135" y="361" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">83</text>
+<rect x="865" y="369" width="270" height="9" rx="4" fill="#262a3a"/><rect x="865" y="369" width="224" height="9" rx="4" fill="url(#g)"/>
+<rect x="865" y="445" width="270" height="42" rx="12" fill="url(#g)"/>
+<text x="1000.0" y="472" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">Create Gaming Clips</text>
+<text x="245" y="600" fill="#22d3ee" font-size="16" font-weight="700" text-anchor="start">Facecam corner overlay  •  Captions at 82%  •  Punch-in zoom on peaks</text>
+</svg>

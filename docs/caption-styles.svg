@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#083344"/></linearGradient></defs>
+<rect width="1200" height="675" fill="#0c0d12"/>
+<rect x="0" y="0" width="210" height="675" fill="#12131a"/>
+<rect x="24" y="24" width="38" height="38" rx="10" fill="url(#g)"/><text x="43" y="50" font-size="20" text-anchor="middle">🧠</text>
+<text x="72" y="42" fill="#fff" font-size="17" font-weight="700">BrainClip</text><text x="72" y="60" fill="#9ca3af" font-size="12">Studio</text>
+<text x="34" y="105" fill="#cbd5e1" font-size="15" font-weight="400">Home</text>
+<text x="34" y="151" fill="#cbd5e1" font-size="15" font-weight="400">New Clip</text>
+<text x="34" y="197" fill="#cbd5e1" font-size="15" font-weight="400">Projects</text>
+<text x="34" y="243" fill="#cbd5e1" font-size="15" font-weight="400">Templates</text>
+<rect x="16" y="267" width="178" height="36" rx="10" fill="url(#g)"/>
+<text x="34" y="289" fill="#fff" font-size="15" font-weight="700">Caption Styles</text>
+<text x="34" y="335" fill="#cbd5e1" font-size="15" font-weight="400">Settings</text>
+<text x="34" y="381" fill="#cbd5e1" font-size="15" font-weight="400">Live Stream</text>
+<rect x="24" y="610" width="76" height="34" rx="17" fill="#1f2937"/><circle cx="42" cy="627" r="12" fill="url(#g)"/><text x="42" y="632" font-size="12" text-anchor="middle">🌙</text><text x="72" y="632" font-size="13">☀️</text>
+<text x="245" y="58" fill="#fff" font-size="30" font-weight="800">Caption Styles</text>
+<text x="245" y="84" fill="#9ca3af" font-size="15">28 styles with live preview. Captions OFF = perfectly clean video.</text>
+<rect x="245" y="115" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="261" y="131" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="391" y="173" fill="#fde047" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="267" y="227" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Karaoke Gold</text>
+<rect x="435" y="209" width="86" height="36" rx="18" fill="url(#g)"/>
+<text x="478.0" y="232" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">Selected</text>
+<rect x="557" y="115" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="573" y="131" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="703" y="173" fill="#22d3ee" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="579" y="227" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Neon</text>
+<rect x="869" y="115" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="885" y="131" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="1015" y="173" fill="#fff" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="891" y="227" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Word Pop</text>
+<rect x="245" y="273" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="261" y="289" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="391" y="331" fill="#a78bfa" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="267" y="385" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Highlight</text>
+<rect x="557" y="273" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="573" y="289" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="703" y="331" fill="#fff" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="579" y="385" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Typewriter</text>
+<rect x="869" y="273" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="885" y="289" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="1015" y="331" fill="#fda4af" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="891" y="385" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Comic</text>
+<rect x="245" y="431" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="261" y="447" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="391" y="489" fill="#fff" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="267" y="543" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Podcast Clean</text>
+<rect x="557" y="431" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="573" y="447" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="703" y="489" fill="#facc15" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="579" y="543" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Gaming Bold</text>
+<rect x="869" y="431" width="292" height="138" rx="16" fill="#171923" stroke="#262a3a"/>
+<rect x="885" y="447" width="260" height="66" rx="12" fill="#05070d"/>
+<text x="1015" y="489" fill="#4ade80" font-size="19" font-weight="800" text-anchor="middle">watch till the END</text>
+<text x="891" y="543" fill="#fff" font-size="15" font-weight="700" text-anchor="start">Hinglish Pop</text>
+<text x="245" y="625" fill="#22d3ee" font-size="15" font-weight="600" text-anchor="start">Customize color, size and position — preview updates live.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#083344"/></linearGradient></defs>
+<rect width="1200" height="675" fill="#0c0d12"/>
+<rect x="0" y="0" width="210" height="675" fill="#12131a"/>
+<rect x="24" y="24" width="38" height="38" rx="10" fill="url(#g)"/><text x="43" y="50" font-size="20" text-anchor="middle">🧠</text>
+<text x="72" y="42" fill="#fff" font-size="17" font-weight="700">BrainClip</text><text x="72" y="60" fill="#9ca3af" font-size="12">Studio</text>
+<text x="34" y="105" fill="#cbd5e1" font-size="15" font-weight="400">Home</text>
+<rect x="16" y="129" width="178" height="36" rx="10" fill="url(#g)"/>
+<text x="34" y="151" fill="#fff" font-size="15" font-weight="700">New Clip</text>
+<text x="34" y="197" fill="#cbd5e1" font-size="15" font-weight="400">Projects</text>
+<text x="34" y="243" fill="#cbd5e1" font-size="15" font-weight="400">Templates</text>
+<text x="34" y="289" fill="#cbd5e1" font-size="15" font-weight="400">Caption Styles</text>
+<text x="34" y="335" fill="#cbd5e1" font-size="15" font-weight="400">Settings</text>
+<text x="34" y="381" fill="#cbd5e1" font-size="15" font-weight="400">Live Stream</text>
+<rect x="24" y="610" width="76" height="34" rx="17" fill="#1f2937"/><circle cx="42" cy="627" r="12" fill="url(#g)"/><text x="42" y="632" font-size="12" text-anchor="middle">🌙</text><text x="72" y="632" font-size="13">☀️</text>
+<text x="245" y="58" fill="#fff" font-size="30" font-weight="800">Podcast Mode</text>
+<text x="245" y="84" fill="#9ca3af" font-size="15">Camera cuts to whoever is talking — automatically.</text>
+<rect x="300" y="120" width="220" height="420" rx="26" fill="#111827" stroke="#374151" stroke-width="3"/>
+<rect x="308" y="128" width="204" height="404" rx="20" fill="url(#hero)"/>
+<circle cx="410.0" cy="296.4" r="42" fill="#7c3aed" opacity="0.85"/><circle cx="410.0" cy="283.79999999999995" r="20.16" fill="#fcd9b8"/><path d="M376.4 338.4 Q410.0 296.4 443.6 338.4 Z" fill="#06b6d4"/>
+<text x="410.0" y="162" fill="#fde047" font-size="15" font-weight="800" text-anchor="middle">Parents create this fear</text>
+<rect x="318" y="448" width="184" height="38" rx="10" fill="#000" opacity="0.55"/>
+<text x="410.0" y="473" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">never say THIS first</text>
+<rect x="442" y="178" width="64" height="28" rx="14" fill="url(#g)"/>
+<text x="474" y="197" fill="#fff" font-size="13" font-weight="800" text-anchor="middle">🧠 86</text>
+<rect x="570" y="120" width="595" height="420" rx="16" fill="#171923" stroke="#262a3a"/>
+<text x="600" y="160" fill="#fff" font-size="20" font-weight="700" text-anchor="start">Active-speaker camera</text>
+<text x="600" y="190" fill="#9ca3af" font-size="14" font-weight="400" text-anchor="start">Mouth motion + faces + transcript decide the shot.</text>
+<text x="600" y="235" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Hook (first 2.5s)</text>
+<text x="1135" y="235" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">92</text>
+<rect x="600" y="243" width="535" height="9" rx="4" fill="#262a3a"/><rect x="600" y="243" width="492" height="9" rx="4" fill="url(#g)"/>
+<text x="600" y="283" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Emotion</text>
+<text x="1135" y="283" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">81</text>
+<rect x="600" y="291" width="535" height="9" rx="4" fill="#262a3a"/><rect x="600" y="291" width="433" height="9" rx="4" fill="url(#g)"/>
+<text x="600" y="331" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Pacing</text>
+<text x="1135" y="331" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">78</text>
+<rect x="600" y="339" width="535" height="9" rx="4" fill="#262a3a"/><rect x="600" y="339" width="417" height="9" rx="4" fill="url(#g)"/>
+<text x="600" y="379" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Payoff</text>
+<text x="1135" y="379" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">88</text>
+<rect x="600" y="387" width="535" height="9" rx="4" fill="#262a3a"/><rect x="600" y="387" width="471" height="9" rx="4" fill="url(#g)"/>
+<text x="600" y="427" fill="#cbd5e1" font-size="13" font-weight="400" text-anchor="start">Loop potential</text>
+<text x="1135" y="427" fill="#22d3ee" font-size="13" font-weight="700" text-anchor="end">74</text>
+<rect x="600" y="435" width="535" height="9" rx="4" fill="#262a3a"/><rect x="600" y="435" width="396" height="9" rx="4" fill="url(#g)"/>
+<rect x="600" y="478" width="150" height="36" rx="18" fill="url(#g)"/>
+<text x="675.0" y="501" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">🎙️ Speaker A</text>
+<rect x="765" y="478" width="150" height="36" rx="18" fill="#1f2937"/>
+<text x="840.0" y="501" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">🎙️ Speaker B</text>
+<rect x="930" y="478" width="180" height="36" rx="18" fill="#1f2937"/>
+<text x="1020.0" y="501" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">Captions 68%</text>
+<text x="245" y="600" fill="#22d3ee" font-size="16" font-weight="700" text-anchor="start">Brain Score 86/100  •  Grade A  •  Quality mode keeps 65+</text>
+</svg>
