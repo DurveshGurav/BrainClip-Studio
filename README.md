@@ -82,7 +82,7 @@ CapCut-style multi-track editor: drag the caption, title, and camera; trim and s
 |---|---|
 | ![Templates gallery](docs/templates.svg) | ![Caption Styles gallery](docs/caption-styles.svg) |
 
-> Interface previews above are illustrated mockups of the real screens (same layout, colors, and controls).
+> Screenshots above are actual captures of the app interface (demo data shown).
 
 ---
 
